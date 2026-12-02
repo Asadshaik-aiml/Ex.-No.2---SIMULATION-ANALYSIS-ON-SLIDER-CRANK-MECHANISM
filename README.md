@@ -37,8 +37,8 @@
 <img width="1160" height="732" alt="Screenshot 2026-12-02 084713" src="https://github.com/user-attachments/assets/3acfea05-94f2-47fd-b241-877f3844594f" />
 
 
-### Name:Stuart Matthew A
-### Register Number: 26012784
+### Name: SHAIK ASAD
+### Register Number: 26008389
 
 ## RESULT:
 ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
